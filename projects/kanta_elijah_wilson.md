@@ -10,7 +10,7 @@ labels:
   - Oral
   - Breast Cancer
   - AI
-summary: "My undergraduate mentees Elijah Saloma, Kanta Saito, and Wilson Huynh presented their work on the development of automatic mammographic anomaly identification software they developed for use in the women in the HIPIMR at the UROP Symposium in Honolulu."
+summary: "My undergraduate mentees Elijah Saloma (right), Kanta Saito (left), and Wilson Huynh (middle) presented their work on the development of automatic mammographic anomaly identification software they developed for use in the women in the HIPIMR at the UROP Symposium in Honolulu."
 ---
 {% include captioned-image.html image="arianna/urop_first_slide.jpg" caption="Wilson, Kanta, and Elijah presented this work at the Undergraduate Research Opportunities Program Symposium in Spring 2026. Their slide deck describes the methods and results of their methods on our internal validation set." %}
 
